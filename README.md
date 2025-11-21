@@ -1,0 +1,1 @@
+# -an-lise-de-consumo-de-energia-dom-stica
